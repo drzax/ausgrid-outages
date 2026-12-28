@@ -206,7 +206,7 @@
   {
     "EventId": 146678,
     "OutageDisplayType": "P",
-    "PowerStatus": "ProceedingAsScheduled",
+    "PowerStatus": "Completed",
     "Cause": "turning off power temporarily for nearby construction",
     "Reason": null,
     "Area": [
@@ -216,7 +216,7 @@
     "StartDateTime": "2026-12-27T19:30:00Z",
     "EstRestTime": "2026-12-28T01:00:00Z",
     "DelayInHours": 0,
-    "ActualRestoreTime": null,
+    "ActualRestoreTime": "2026-12-28T02:00:00Z",
     "MarkerLocation": {
       "lat": -32.94644,
       "lng": 151.61006
@@ -231,87 +231,6 @@
       "Railway St"
     ],
     "AffectedCustomers": 1
-  },
-  {
-    "EventId": 834016865,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "customer equipment fault",
-    "Reason": null,
-    "Area": [
-      "Miranda"
-    ],
-    "WhenUpdated": "2026-12-27T14:01:57Z",
-    "StartDateTime": "2026-12-24T22:20:00Z",
-    "EstRestTime": null,
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -34.03072,
-      "lng": 151.10357
-    },
-    "Bounds": {
-      "bottomleftlat": -34.03077,
-      "bottomleftlng": 151.10352,
-      "toprightlat": -34.03067,
-      "toprightlng": 151.10362
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 14
-  },
-  {
-    "EventId": 834019213,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "overhead line damage",
-    "Reason": null,
-    "Area": [
-      "Brookvale"
-    ],
-    "WhenUpdated": "2026-12-27T14:01:59Z",
-    "StartDateTime": "2026-12-26T23:45:00Z",
-    "EstRestTime": "2026-12-28T03:00:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.76584,
-      "lng": 151.27441
-    },
-    "Bounds": {
-      "bottomleftlat": -33.76691,
-      "bottomleftlng": 151.27328,
-      "toprightlat": -33.76477,
-      "toprightlng": 151.27554
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 22
-  },
-  {
-    "EventId": 834016723,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "customer equipment fault",
-    "Reason": null,
-    "Area": [
-      "Wyong"
-    ],
-    "WhenUpdated": "2026-12-27T14:02:03Z",
-    "StartDateTime": "2026-12-24T20:55:00Z",
-    "EstRestTime": null,
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.28585,
-      "lng": 151.42707
-    },
-    "Bounds": {
-      "bottomleftlat": -33.2859,
-      "bottomleftlng": 151.42702,
-      "toprightlat": -33.2858,
-      "toprightlng": 151.42712
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 19
   },
   {
     "EventId": 834015687,
@@ -342,33 +261,6 @@
     "AffectedCustomers": 21
   },
   {
-    "EventId": 834016592,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "overhead line damage",
-    "Reason": null,
-    "Area": [
-      "Freshwater"
-    ],
-    "WhenUpdated": "2026-12-27T14:02:16Z",
-    "StartDateTime": "2026-12-24T16:30:00Z",
-    "EstRestTime": "2026-12-28T12:30:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.7798,
-      "lng": 151.27815
-    },
-    "Bounds": {
-      "bottomleftlat": -33.77985,
-      "bottomleftlng": 151.2781,
-      "toprightlat": -33.77975,
-      "toprightlng": 151.2782
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 9
-  },
-  {
     "EventId": 834018821,
     "OutageDisplayType": "U",
     "PowerStatus": "InProgress",
@@ -394,6 +286,33 @@
     },
     "StreetsAffected": [],
     "AffectedCustomers": 3
+  },
+  {
+    "EventId": 834019332,
+    "OutageDisplayType": "U",
+    "PowerStatus": "InProgress",
+    "Cause": "Under investigation",
+    "Reason": null,
+    "Area": [
+      "Wangi Wangi"
+    ],
+    "WhenUpdated": "2026-12-28T00:43:53Z",
+    "StartDateTime": "2026-12-28T00:05:00Z",
+    "EstRestTime": "2026-12-28T03:30:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": null,
+    "MarkerLocation": {
+      "lat": -33.07064,
+      "lng": 151.59385
+    },
+    "Bounds": {
+      "bottomleftlat": -33.07555,
+      "bottomleftlng": 151.57733,
+      "toprightlat": -33.06573,
+      "toprightlng": 151.61036
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 510
   },
   {
     "EventId": 834018850,
@@ -424,34 +343,6 @@
     "AffectedCustomers": 2
   },
   {
-    "EventId": 834019223,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "emergency repairs needed",
-    "Reason": null,
-    "Area": [
-      "Mangrove Mountain",
-      "Somersby"
-    ],
-    "WhenUpdated": "2026-12-27T19:14:27Z",
-    "StartDateTime": "2026-12-27T08:55:00Z",
-    "EstRestTime": "2026-12-28T02:00:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.32289,
-      "lng": 151.26769
-    },
-    "Bounds": {
-      "bottomleftlat": -33.32426,
-      "bottomleftlng": 151.26524,
-      "toprightlat": -33.32152,
-      "toprightlng": 151.27013
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 6
-  },
-  {
     "EventId": 834017608,
     "OutageDisplayType": "U",
     "PowerStatus": "InProgress",
@@ -479,181 +370,17 @@
     "AffectedCustomers": 19
   },
   {
-    "EventId": 834019075,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "equipment fault",
-    "Reason": null,
-    "Area": [
-      "Lemon Tree Passage",
-      "Mallabula"
-    ],
-    "WhenUpdated": "2026-12-27T20:21:37Z",
-    "StartDateTime": "2026-12-27T00:30:00Z",
-    "EstRestTime": "2026-12-28T06:00:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -32.72877,
-      "lng": 152.02639
-    },
-    "Bounds": {
-      "bottomleftlat": -32.73019,
-      "bottomleftlng": 152.02525,
-      "toprightlat": -32.72736,
-      "toprightlng": 152.02752
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 2
-  },
-  {
-    "EventId": 834019295,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "Under investigation",
-    "Reason": null,
-    "Area": [
-      "Eastwood"
-    ],
-    "WhenUpdated": "2026-12-27T22:21:37Z",
-    "StartDateTime": "2026-12-27T21:55:00Z",
-    "EstRestTime": "2026-12-28T03:00:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.78898,
-      "lng": 151.08976
-    },
-    "Bounds": {
-      "bottomleftlat": -33.79064,
-      "bottomleftlng": 151.0888,
-      "toprightlat": -33.78732,
-      "toprightlng": 151.09073
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 61
-  },
-  {
-    "EventId": 834019210,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "overhead line damage",
-    "Reason": null,
-    "Area": [
-      "Five Dock"
-    ],
-    "WhenUpdated": "2026-12-27T22:49:38Z",
-    "StartDateTime": "2026-12-27T07:20:00Z",
-    "EstRestTime": "2026-12-28T03:00:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.86481,
-      "lng": 151.11711
-    },
-    "Bounds": {
-      "bottomleftlat": -33.86547,
-      "bottomleftlng": 151.11638,
-      "toprightlat": -33.86415,
-      "toprightlng": 151.11784
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 22
-  },
-  {
-    "EventId": 834019281,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "Under investigation",
-    "Reason": null,
-    "Area": [
-      "Canada Bay",
-      "Five Dock"
-    ],
-    "WhenUpdated": "2026-12-27T22:57:02Z",
-    "StartDateTime": "2026-12-27T19:35:00Z",
-    "EstRestTime": "2026-12-28T02:30:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.86499,
-      "lng": 151.11729
-    },
-    "Bounds": {
-      "bottomleftlat": -33.86597,
-      "bottomleftlng": 151.11623,
-      "toprightlat": -33.86401,
-      "toprightlng": 151.11836
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 32
-  },
-  {
-    "EventId": 834019274,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "overhead line damage",
-    "Reason": null,
-    "Area": [
-      "Dural"
-    ],
-    "WhenUpdated": "2026-12-27T22:58:07Z",
-    "StartDateTime": "2026-12-27T20:30:00Z",
-    "EstRestTime": "2026-12-28T02:00:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.69248,
-      "lng": 151.03588
-    },
-    "Bounds": {
-      "bottomleftlat": -33.69454,
-      "bottomleftlng": 151.03352,
-      "toprightlat": -33.69042,
-      "toprightlng": 151.03825
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 10
-  },
-  {
-    "EventId": 834015546,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "overhead line damage",
-    "Reason": null,
-    "Area": [
-      "Woolwich"
-    ],
-    "WhenUpdated": "2026-12-27T23:10:55Z",
-    "StartDateTime": "2026-12-27T22:10:00Z",
-    "EstRestTime": "2026-12-28T03:30:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -33.83886,
-      "lng": 151.17186
-    },
-    "Bounds": {
-      "bottomleftlat": -33.84046,
-      "bottomleftlng": 151.17103,
-      "toprightlat": -33.83725,
-      "toprightlng": 151.17269
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 19
-  },
-  {
     "EventId": 834018871,
     "OutageDisplayType": "U",
     "PowerStatus": "InProgress",
-    "Cause": "Under investigation",
+    "Cause": "emergency repairs needed",
     "Reason": null,
     "Area": [
       "Sydney"
     ],
-    "WhenUpdated": "2026-12-27T23:23:15Z",
+    "WhenUpdated": "2026-12-27T23:53:41Z",
     "StartDateTime": "2026-12-27T23:15:00Z",
-    "EstRestTime": "2026-12-26T12:30:00Z",
+    "EstRestTime": "2026-12-28T12:30:00Z",
     "DelayInHours": 0,
     "ActualRestoreTime": null,
     "MarkerLocation": {
@@ -670,62 +397,168 @@
     "AffectedCustomers": 12
   },
   {
-    "EventId": 834017961,
-    "OutageDisplayType": "U",
-    "PowerStatus": "InProgress",
-    "Cause": "customer equipment fault",
-    "Reason": null,
-    "Area": [
-      "Charlestown",
-      "Gateshead"
-    ],
-    "WhenUpdated": "2026-12-27T14:01:33Z",
-    "StartDateTime": "2026-12-25T06:40:00Z",
-    "EstRestTime": "2026-12-26T05:30:00Z",
-    "DelayInHours": 0,
-    "ActualRestoreTime": null,
-    "MarkerLocation": {
-      "lat": -32.98137,
-      "lng": 151.69531
-    },
-    "Bounds": {
-      "bottomleftlat": -32.98142,
-      "bottomleftlng": 151.69526,
-      "toprightlat": -32.98132,
-      "toprightlng": 151.69536
-    },
-    "StreetsAffected": [],
-    "AffectedCustomers": 12
-  },
-  {
-    "EventId": 834017202,
+    "EventId": 834016592,
     "OutageDisplayType": "U",
     "PowerStatus": "InProgress",
     "Cause": "overhead line damage",
     "Reason": null,
     "Area": [
-      "Arcadia",
-      "Berowra",
-      "Berowra Creek",
-      "Berowra Waters"
+      "Freshwater"
     ],
-    "WhenUpdated": "2026-12-27T14:02:18Z",
-    "StartDateTime": "2026-12-25T00:50:00Z",
-    "EstRestTime": "2026-12-28T11:00:00Z",
+    "WhenUpdated": "2026-12-28T00:25:36Z",
+    "StartDateTime": "2026-12-24T16:30:00Z",
+    "EstRestTime": "2026-12-28T12:30:00Z",
     "DelayInHours": 0,
     "ActualRestoreTime": null,
     "MarkerLocation": {
-      "lat": -33.57624,
-      "lng": 151.13015
+      "lat": -33.7798,
+      "lng": 151.27815
     },
     "Bounds": {
-      "bottomleftlat": -33.57952,
-      "bottomleftlng": 151.12845,
-      "toprightlat": -33.57296,
-      "toprightlng": 151.13186
+      "bottomleftlat": -33.77985,
+      "bottomleftlng": 151.2781,
+      "toprightlat": -33.77975,
+      "toprightlng": 151.2782
     },
     "StreetsAffected": [],
-    "AffectedCustomers": 149
+    "AffectedCustomers": 9
+  },
+  {
+    "EventId": 834019126,
+    "OutageDisplayType": "U",
+    "PowerStatus": "InProgress",
+    "Cause": "Under investigation",
+    "Reason": null,
+    "Area": [
+      "Segenhoe"
+    ],
+    "WhenUpdated": "2026-12-28T00:26:55Z",
+    "StartDateTime": "2026-12-27T03:15:00Z",
+    "EstRestTime": "2026-12-27T08:30:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": null,
+    "MarkerLocation": {
+      "lat": -32.04627,
+      "lng": 150.94565
+    },
+    "Bounds": {
+      "bottomleftlat": -32.04632,
+      "bottomleftlng": 150.9456,
+      "toprightlat": -32.04622,
+      "toprightlng": 150.9457
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 7
+  },
+  {
+    "EventId": 834019350,
+    "OutageDisplayType": "U",
+    "PowerStatus": "InProgress",
+    "Cause": "Under investigation",
+    "Reason": null,
+    "Area": [
+      "Five Dock"
+    ],
+    "WhenUpdated": "2026-12-28T01:12:08Z",
+    "StartDateTime": "2026-12-27T19:35:00Z",
+    "EstRestTime": "2026-12-28T06:30:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": null,
+    "MarkerLocation": {
+      "lat": -33.86519,
+      "lng": 151.11683
+    },
+    "Bounds": {
+      "bottomleftlat": -33.86524,
+      "bottomleftlng": 151.11678,
+      "toprightlat": -33.86514,
+      "toprightlng": 151.11688
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 10
+  },
+  {
+    "EventId": 834019275,
+    "OutageDisplayType": "U",
+    "PowerStatus": "InProgress",
+    "Cause": "overhead line damage",
+    "Reason": null,
+    "Area": [
+      "Balgowlah",
+      "Fairlight",
+      "Manly"
+    ],
+    "WhenUpdated": "2026-12-28T02:00:59Z",
+    "StartDateTime": "2026-12-27T20:40:00Z",
+    "EstRestTime": "2026-12-28T07:30:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": null,
+    "MarkerLocation": {
+      "lat": -33.79067,
+      "lng": 151.27824
+    },
+    "Bounds": {
+      "bottomleftlat": -33.79181,
+      "bottomleftlng": 151.27697,
+      "toprightlat": -33.78953,
+      "toprightlng": 151.2795
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 73
+  },
+  {
+    "EventId": 834019361,
+    "OutageDisplayType": "U",
+    "PowerStatus": "InProgress",
+    "Cause": "Under investigation",
+    "Reason": null,
+    "Area": [
+      "Sydney"
+    ],
+    "WhenUpdated": "2026-12-28T02:38:06Z",
+    "StartDateTime": "2026-12-28T01:30:00Z",
+    "EstRestTime": "2026-12-28T07:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": null,
+    "MarkerLocation": {
+      "lat": -33.86881,
+      "lng": 151.21192
+    },
+    "Bounds": {
+      "bottomleftlat": -33.86886,
+      "bottomleftlng": 151.21187,
+      "toprightlat": -33.86876,
+      "toprightlng": 151.21197
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 23
+  },
+  {
+    "EventId": 834019213,
+    "OutageDisplayType": "U",
+    "PowerStatus": "InProgress",
+    "Cause": "overhead line damage",
+    "Reason": null,
+    "Area": [
+      "Brookvale"
+    ],
+    "WhenUpdated": "2026-12-28T02:49:37Z",
+    "StartDateTime": "2026-12-26T23:45:00Z",
+    "EstRestTime": "2026-12-28T03:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": null,
+    "MarkerLocation": {
+      "lat": -33.76566,
+      "lng": 151.2744
+    },
+    "Bounds": {
+      "bottomleftlat": -33.76655,
+      "bottomleftlng": 151.27327,
+      "toprightlat": -33.76477,
+      "toprightlng": 151.27554
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 15
   },
   {
     "EventId": 834017447,
@@ -753,6 +586,64 @@
     },
     "StreetsAffected": [],
     "AffectedCustomers": 84
+  },
+  {
+    "EventId": 834017202,
+    "OutageDisplayType": "U",
+    "PowerStatus": "InProgress",
+    "Cause": "overhead line damage",
+    "Reason": null,
+    "Area": [
+      "Arcadia",
+      "Berowra",
+      "Berowra Creek",
+      "Berowra Waters"
+    ],
+    "WhenUpdated": "2026-12-28T01:08:52Z",
+    "StartDateTime": "2026-12-25T00:50:00Z",
+    "EstRestTime": "2026-12-28T11:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": null,
+    "MarkerLocation": {
+      "lat": -33.57624,
+      "lng": 151.13015
+    },
+    "Bounds": {
+      "bottomleftlat": -33.57952,
+      "bottomleftlng": 151.12845,
+      "toprightlat": -33.57296,
+      "toprightlng": 151.13186
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 149
+  },
+  {
+    "EventId": 834017961,
+    "OutageDisplayType": "U",
+    "PowerStatus": "InProgress",
+    "Cause": "customer equipment fault",
+    "Reason": null,
+    "Area": [
+      "Charlestown",
+      "Gateshead"
+    ],
+    "WhenUpdated": "2026-12-28T02:59:44Z",
+    "StartDateTime": "2026-12-25T06:40:00Z",
+    "EstRestTime": "2026-12-26T05:30:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": null,
+    "MarkerLocation": {
+      "lat": -32.98137,
+      "lng": 151.69531
+    },
+    "Bounds": {
+      "bottomleftlat": -32.98142,
+      "bottomleftlng": 151.69526,
+      "toprightlat": -32.98132,
+      "toprightlng": 151.69536
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 12
   },
   {
     "EventId": 834019231,
@@ -915,5 +806,306 @@
     },
     "StreetsAffected": [],
     "AffectedCustomers": 8
+  },
+  {
+    "EventId": 834019295,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "Under investigation",
+    "Reason": null,
+    "Area": [
+      "Eastwood"
+    ],
+    "WhenUpdated": "2026-12-27T23:38:36Z",
+    "StartDateTime": "2026-12-27T21:55:00Z",
+    "EstRestTime": "2026-12-28T03:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-27T23:37:21Z",
+    "MarkerLocation": {
+      "lat": -33.78898,
+      "lng": 151.08976
+    },
+    "Bounds": {
+      "bottomleftlat": -33.79064,
+      "bottomleftlng": 151.0888,
+      "toprightlat": -33.78732,
+      "toprightlng": 151.09073
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 61
+  },
+  {
+    "EventId": 834016865,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "customer equipment fault",
+    "Reason": null,
+    "Area": [
+      "Miranda"
+    ],
+    "WhenUpdated": "2026-12-28T00:08:59Z",
+    "StartDateTime": "2026-12-24T22:20:00Z",
+    "EstRestTime": null,
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T00:08:59Z",
+    "MarkerLocation": {
+      "lat": -34.03072,
+      "lng": 151.10357
+    },
+    "Bounds": {
+      "bottomleftlat": -34.03077,
+      "bottomleftlng": 151.10352,
+      "toprightlat": -34.03067,
+      "toprightlng": 151.10362
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 14
+  },
+  {
+    "EventId": 834016723,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "customer equipment fault",
+    "Reason": null,
+    "Area": [
+      "Wyong"
+    ],
+    "WhenUpdated": "2026-12-28T00:19:27Z",
+    "StartDateTime": "2026-12-24T20:55:00Z",
+    "EstRestTime": null,
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T00:19:27Z",
+    "MarkerLocation": {
+      "lat": -33.28585,
+      "lng": 151.42707
+    },
+    "Bounds": {
+      "bottomleftlat": -33.2859,
+      "bottomleftlng": 151.42702,
+      "toprightlat": -33.2858,
+      "toprightlng": 151.42712
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 19
+  },
+  {
+    "EventId": 834015546,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "overhead line damage",
+    "Reason": null,
+    "Area": [
+      "Woolwich"
+    ],
+    "WhenUpdated": "2026-12-28T00:57:14Z",
+    "StartDateTime": "2026-12-27T22:10:00Z",
+    "EstRestTime": "2026-12-28T03:30:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-27T23:58:43Z",
+    "MarkerLocation": {
+      "lat": -33.83921,
+      "lng": 151.17186
+    },
+    "Bounds": {
+      "bottomleftlat": -33.83926,
+      "bottomleftlng": 151.17181,
+      "toprightlat": -33.83916,
+      "toprightlng": 151.17191
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 19
+  },
+  {
+    "EventId": 834019281,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "customer equipment fault",
+    "Reason": null,
+    "Area": [
+      "Canada Bay",
+      "Five Dock"
+    ],
+    "WhenUpdated": "2026-12-28T01:13:22Z",
+    "StartDateTime": "2026-12-27T19:35:00Z",
+    "EstRestTime": "2026-12-28T02:30:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T01:11:04Z",
+    "MarkerLocation": {
+      "lat": -33.86499,
+      "lng": 151.11729
+    },
+    "Bounds": {
+      "bottomleftlat": -33.86597,
+      "bottomleftlng": 151.11621,
+      "toprightlat": -33.86401,
+      "toprightlng": 151.11836
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 22
+  },
+  {
+    "EventId": 834019170,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "overhead line damage",
+    "Reason": null,
+    "Area": [
+      "Cronulla"
+    ],
+    "WhenUpdated": "2026-12-28T01:35:28Z",
+    "StartDateTime": "2026-12-28T00:05:00Z",
+    "EstRestTime": "2026-12-28T05:30:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T01:12:13Z",
+    "MarkerLocation": {
+      "lat": -34.0515,
+      "lng": 151.14965
+    },
+    "Bounds": {
+      "bottomleftlat": -34.05155,
+      "bottomleftlng": 151.1496,
+      "toprightlat": -34.05145,
+      "toprightlng": 151.1497
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 67
+  },
+  {
+    "EventId": 834019274,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "overhead line damage",
+    "Reason": null,
+    "Area": [
+      "Dural"
+    ],
+    "WhenUpdated": "2026-12-28T02:25:28Z",
+    "StartDateTime": "2026-12-27T21:45:00Z",
+    "EstRestTime": "2026-12-28T02:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T02:06:24Z",
+    "MarkerLocation": {
+      "lat": -33.69248,
+      "lng": 151.03588
+    },
+    "Bounds": {
+      "bottomleftlat": -33.69454,
+      "bottomleftlng": 151.03352,
+      "toprightlat": -33.69042,
+      "toprightlng": 151.03825
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 10
+  },
+  {
+    "EventId": 834019223,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "emergency repairs needed",
+    "Reason": null,
+    "Area": [
+      "Mangrove Mountain",
+      "Somersby"
+    ],
+    "WhenUpdated": "2026-12-28T02:27:33Z",
+    "StartDateTime": "2026-12-27T08:55:00Z",
+    "EstRestTime": "2026-12-28T02:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T02:06:43Z",
+    "MarkerLocation": {
+      "lat": -33.32289,
+      "lng": 151.26769
+    },
+    "Bounds": {
+      "bottomleftlat": -33.32426,
+      "bottomleftlng": 151.26524,
+      "toprightlat": -33.32152,
+      "toprightlng": 151.27013
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 6
+  },
+  {
+    "EventId": 834019367,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "Under investigation",
+    "Reason": null,
+    "Area": [
+      "Church Point",
+      "McCarrs Creek"
+    ],
+    "WhenUpdated": "2026-12-28T02:34:02Z",
+    "StartDateTime": "2026-12-28T01:55:00Z",
+    "EstRestTime": "2026-12-28T07:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T02:28:21Z",
+    "MarkerLocation": {
+      "lat": -33.64388,
+      "lng": 151.27664
+    },
+    "Bounds": {
+      "bottomleftlat": -33.64544,
+      "bottomleftlng": 151.2745,
+      "toprightlat": -33.64231,
+      "toprightlng": 151.27878
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 14
+  },
+  {
+    "EventId": 834019210,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "customer equipment fault",
+    "Reason": null,
+    "Area": [
+      "Five Dock"
+    ],
+    "WhenUpdated": "2026-12-28T02:39:16Z",
+    "StartDateTime": "2026-12-27T19:35:00Z",
+    "EstRestTime": "2026-12-28T03:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T01:11:04Z",
+    "MarkerLocation": {
+      "lat": -33.86481,
+      "lng": 151.11711
+    },
+    "Bounds": {
+      "bottomleftlat": -33.86547,
+      "bottomleftlng": 151.11638,
+      "toprightlat": -33.86415,
+      "toprightlng": 151.11784
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 22
+  },
+  {
+    "EventId": 834019075,
+    "OutageDisplayType": "U",
+    "PowerStatus": "Restored",
+    "Cause": "equipment fault",
+    "Reason": null,
+    "Area": [
+      "Lemon Tree Passage",
+      "Mallabula"
+    ],
+    "WhenUpdated": "2026-12-28T02:54:31Z",
+    "StartDateTime": "2026-12-27T00:30:00Z",
+    "EstRestTime": "2026-12-28T06:00:00Z",
+    "DelayInHours": 0,
+    "ActualRestoreTime": "2026-12-28T01:38:57Z",
+    "MarkerLocation": {
+      "lat": -32.72877,
+      "lng": 152.02639
+    },
+    "Bounds": {
+      "bottomleftlat": -32.73019,
+      "bottomleftlng": 152.02525,
+      "toprightlat": -32.72736,
+      "toprightlng": 152.02752
+    },
+    "StreetsAffected": [],
+    "AffectedCustomers": 2
   }
 ]
